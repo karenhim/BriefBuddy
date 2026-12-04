@@ -1,0 +1,22 @@
+Spree Krankenkasse
+Kundenservice, Postfach 10 20 30, 10001 Berlin
+
+Frau Mei Beispielname
+Studentendorf 5
+14195 Berlin
+
+Versichertennummer: A123456789                        Berlin, 25.11.2026
+
+Ihre Versicherung als Studentin
+
+Sehr geehrte Frau Beispielname,
+
+damit wir Sie auch im Sommersemester 2027 in der günstigen Krankenversicherung der Studenten
+versichern können, benötigen wir Ihre Immatrikulationsbescheinigung für das Sommersemester
+2027. Bitte senden Sie uns diese bis zum 31.01.2027 zu, zum Beispiel über unsere App.
+
+Ohne Nachweis müssen wir Sie ab dem 01.04.2027 als freiwilliges Mitglied zum höheren Beitrag
+versichern.
+
+Freundliche Grüße
+Ihre Spree Krankenkasse

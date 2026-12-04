@@ -1,0 +1,21 @@
+# Copy to config.yaml to override any value. Every key here is a default:
+# config.yaml only needs the keys you want to change.
+
+models:
+  ocr: claude-haiku-5-5          # reads photos / scanned PDFs
+  extraction: claude-haiku-5-5   # small model for the per-letter work
+  explainer: claude-haiku-5-5
+  judge: claude-haiku-5-5        # decides whether two "action" texts mean the same
+  reflection: claude-sonnet-5-5  # larger model, only for the weekly reflection
+
+# USD per million tokens [input, output]. Check https://claude.com/pricing
+prices_usd_per_mtok:
+  claude-haiku-5-5: [0.10, 0.50]
+  claude-sonnet-5-5: [2.00, 10.00]
+  claude-sonnet-5: [2.00, 10.00]   # possible server-side fallback for Sonnet 5.5
+eur_per_usd: 0.92
+
+token_cap_per_letter: 4000   # input tokens for one extraction prompt
+memory_examples: 3           # max retrieved past corrections per prompt
+weekly_budget_eur: 5.0       # analysis.py warns when the last 7 days cost more
+explanation_language: en     # en or de

@@ -1,0 +1,15 @@
+config.yaml
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+
+# Everything under data/ is runtime state with (masked) letter content.
+data/
+
+# Derived per run: regenerate with sweep / analysis / reflection / viewer.
+traces/
+analysis/
+comparisons/
+dashboard/
