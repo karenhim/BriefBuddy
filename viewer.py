@@ -47,7 +47,7 @@ def learning_gain(runs):
 PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Behördenbrief Lite - evaluation</title>
+<title>BriefBuddy - evaluation</title>
 <style>
 .viz-root { color-scheme: light;
   --surface-0:#f6f6f4; --surface-1:#ffffff; --text-primary:#191919; --text-secondary:#666666;
@@ -86,7 +86,7 @@ td.num, th.num { text-align:right; }
 .empty { color:var(--text-secondary); }
 </style></head>
 <body><div class="viz-root"><main>
-<h1>Behördenbrief Lite: evaluation</h1>
+<h1>BriefBuddy: evaluation</h1>
 <p class="sub">Field accuracy on the gold set, run by run. Built from runs/runs.jsonl and rules/*.json.</p>
 <div class="tiles" id="tiles"></div>
 <div class="card"><h2>Accuracy across runs (memory on)</h2>

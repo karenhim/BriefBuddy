@@ -14,9 +14,9 @@ def make_ics(deadline_iso, summary, description=""):
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
-        "PRODID:-//Behoerdenbrief Lite//EN",
+        "PRODID:-//BriefBuddy//EN",
         "BEGIN:VEVENT",
-        f"UID:{uuid.uuid4()}@behoerdenbrief-lite",
+        f"UID:{uuid.uuid4()}@briefbuddy",
         f"DTSTAMP:{time.strftime('%Y%m%dT%H%M%SZ', time.gmtime())}",
         f"DTSTART;VALUE=DATE:{day:%Y%m%d}",
         f"DTEND;VALUE=DATE:{day + timedelta(days=1):%Y%m%d}",

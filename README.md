@@ -1,4 +1,4 @@
-# Behördenbrief Lite
+# BriefBuddy
 
 Turns a photo or PDF of a German official letter (Finanzamt, Bürgeramt, Krankenkasse,
 Rundfunkbeitrag, Jobcenter, Landesamt für Einwanderung) into one result card:
